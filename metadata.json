@@ -1,0 +1,8 @@
+{
+  "name": "Medi Mitra",
+  "description": "Medi Mitra verification workflow update 50: patient-safe medicine checks and real-time guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
